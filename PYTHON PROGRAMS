@@ -1,0 +1,132 @@
+FINDING VOWELS IN THUNDER SOFT USING FOR LOOP
+st = "thunder soft"
+vowels = "aeiouAEIOU"
+
+vowel_count = 0
+consonant_count = 0
+i = 0
+
+while i < len(st):
+    if st[i].isalpha():
+        if st[i] in vowels:    
+            vowel_count += 1
+        else:
+            consonant_count += 1
+    i += 1
+
+print("Vowels:", vowel_count)
+print("Consonants:", consonant_count)
+
+
+FINDING VOWELS IN THUNDER SOFT USING WHILE LOOP
+
+st = "thunder soft"
+vowels = "aeiouAEIOU"
+
+vowel_count = 0
+consonant_count = 0
+i = 0
+
+while i < len(st):
+    if st[i].isalpha():
+        if st[i] in vowels:
+            vowel_count += 1
+        else:
+            consonant_count += 1
+    i += 1
+
+print("Vowels:", vowel_count)
+print("Consonants:", consonant_count)
+
+FIND EVEN AND ODD NUMBER USING FOR LOOP.
+l = [10,11,12,13,14,15,20,25,30,35,40,100,101]
+
+even = []
+odd = []
+
+for num in l:
+    if num % 2 == 0:
+        even.append(num)
+    else:
+        odd.append(num)
+
+print("Even numbers:", even)
+print("Odd numbers:", odd)
+
+FIND EVEN AND ODD USING WHILE LOOP
+
+l = [10,11,12,13,14,15,20,25,30,35,40,100,101]
+
+even = []
+odd = []
+
+i = 0
+while i < len(l):
+    if l[i] % 2 == 0:
+        even.append(l[i])
+    else:
+        odd.append(l[i])
+    i += 1
+
+print("Even numbers:", even)
+print("Odd numbers:", odd)
+
+PRIME NUMBER PROGRAM USING WHILE LOOP
+
+L = [10, 20, 30, [100, 200, 300], 40, 50, [101, 102, 103], 60]
+
+print("Prime numbers:")
+
+i = 0
+while i < len(L):
+    if isinstance(L[i], list):
+        j = 0
+        while j < len(L[i]):
+            num = L[i][j]
+            if num > 1:
+                k = 2
+                while k < num:
+                    if num % k == 0:
+                        break
+                    k += 1
+                else:
+                    print(num)
+            j += 1
+    else:
+        num = L[i]
+        if num > 1:
+            k = 2
+            while k < num:
+                if num % k == 0:
+                    break
+                k += 1
+            else:
+                print(num)
+    i += 1
+
+PRIME NUMBER PROGRAM USING FOR LOOP
+
+L = [10, 20, 30, [100, 200, 300], 40, 50, [101, 102, 103], 60]
+
+print("Prime numbers:")
+
+for item in L:
+    if isinstance(item, list):        # check nested list
+        for num in item:
+            if num > 1:
+                for i in range(2, num):
+                    if num % i == 0:
+                        break
+                else:
+                    print(num)
+    else:
+        num = item
+        if num > 1:
+            for i in range(2, num):
+                if num % i == 0:
+                    break
+            else:
+                print(num)
+
+
+
